@@ -13,7 +13,7 @@ Didn't Had chance to explore other versions, although this is the latest version
 
 ## Download, Use, Troubleshoot 💡
 🔽 Downloads:
-- Mediafire link [here](https://www.mediafire.com/folder/5byfqszg0ylvz/pb2-main-menu-fix)
+- Mediafire link [here](https://www.mediafire.com/folder/9edf971dh8oh8/pb2-main-menu-fix)
 - Mega link [here](https://mega.nz/folder/BEQEzC6Y#A0lB9adEaCwmnUVEB_dtHw)
 - Github file link [here](https://github.com/xAloh-YTx/pb2-main-menu-fix/releases)
 
